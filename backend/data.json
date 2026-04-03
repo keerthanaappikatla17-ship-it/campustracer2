@@ -1,0 +1,92 @@
+{
+  "items": [
+    {
+      "id": 1769023440693,
+      "type": "lost",
+      "name": "wallet",
+      "description": "it is black in colour and has sticker on it",
+      "location": "library",
+      "date": "2026-01-14",
+      "color": "black",
+      "brand": "dont know",
+      "identifiers": "looks thin and sticker at corner",
+      "status": "claimed"
+    },
+    {
+      "id": 1769023546354,
+      "type": "lost",
+      "name": "wallet",
+      "description": "it is black in colour and has sticker on it",
+      "location": "library",
+      "date": "2026-01-14",
+      "color": "black",
+      "brand": "lacoster",
+      "identifiers": "looks thin and sticker at corner",
+      "status": "claimed"
+    },
+    {
+      "id": 1769059092780,
+      "type": "found",
+      "name": "sam",
+      "description": "sam",
+      "location": "sam",
+      "date": "2026-01-07",
+      "color": "sam",
+      "brand": "sam",
+      "identifiers": "sam",
+      "status": "claimed"
+    },
+    {
+      "id": 1769059933217,
+      "type": "found",
+      "name": "wallet",
+      "description": "it looks black in colour, leather",
+      "location": "library",
+      "date": "2026-01-23",
+      "color": "black",
+      "brand": "gucci",
+      "identifiers": "it is wallet. a sticker at the bottom",
+      "finderContact": {
+        "name": "stacy",
+        "phone": "9492805335",
+        "email": "natur@gmail.com"
+      },
+      "status": "claimed",
+      "claimerContact": {
+        "name": "emily",
+        "phone": "9492879028",
+        "email": "sky@gmail.com"
+      }
+    },
+    {
+      "id": 1774953487223,
+      "type": "lost",
+      "name": "Laptop",
+      "description": "Black Dell laptop",
+      "location": "Library",
+      "date": "2026-03-10",
+      "color": "Black",
+      "brand": "Dell",
+      "identifiers": "Sticker on back",
+      "status": "unclaimed"
+    },
+    {
+      "id": 1774953492421,
+      "type": "found",
+      "name": "Water Bottle",
+      "description": "Blue bottle near canteen",
+      "image": "",
+      "location": "Canteen",
+      "date": "2026-03-18",
+      "color": "Blue",
+      "brand": "Milton",
+      "identifiers": "Sticker on cap",
+      "finderContact": {
+        "name": "Vidhya",
+        "phone": "9876543210",
+        "email": "vidhya@gmail.com"
+      },
+      "status": "claimed"
+    }
+  ]
+}
